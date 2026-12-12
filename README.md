@@ -36,8 +36,8 @@ STM32_CAN_SwitchBoard/
 
 | Name | GitHub |
 |------|--------|
-| _Name_ | _@username_ |
 | Elsiyar Islyamova | [@elsiyar](https://github.com/elsiyar) |
+| Gergely Kelecsényi | [@kelcsenyiger](https://github.com/kelcsenyiger) |
 
 ## Supervisor
 
