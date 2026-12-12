@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=ISO1042DWVR
+PartCategory=Integrated Circuit
+PackageCategory=Small Outline Packages
+PinCount=8
+Version=1.2
+Released=2019-10-10 11:44:30
+Downloaded=2026-12-11 23:30:36
+3D=Y

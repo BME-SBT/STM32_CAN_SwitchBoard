@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PESD2CAN") (type "KiCad") (uri "${KIPRJMOD}/ul_PESD2CAN-215/KiCADv6/2026-11-29_23-00-33.kicad_sym") (options "") (descr ""))
+	(lib (name "R05CTE05S-R") (type "KiCad") (uri "${KIPRJMOD}/R05CTE05S-R/R05CTE05S-R.kicad_sym") (options "") (descr ""))
+	(lib (name "ISO1042DWVR") (type "KiCad") (uri "${KIPRJMOD}/LIB_ISO1042DWVR/ISO1042DWVR/KiCad/ISO1042DWVR.kicad_sym") (options "") (descr ""))
+)
